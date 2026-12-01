@@ -5,13 +5,13 @@ go 1.27
 toolchain go1.27.4
 
 require (
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/roadrunner-server/api-go/v6 v6.1.0
-	github.com/roadrunner-server/config/v6 v6.0.0
-	github.com/roadrunner-server/endure/v2 v2.7.0
+	github.com/roadrunner-server/config/v6 v6.0.1
+	github.com/roadrunner-server/endure/v2 v2.7.2
 	github.com/roadrunner-server/goridge/v4 v4.0.0
 	github.com/roadrunner-server/lock/v6 v6.0.0
-	github.com/roadrunner-server/logger/v6 v6.0.0
+	github.com/roadrunner-server/logger/v6 v6.0.1
 	github.com/roadrunner-server/rpc/v6 v6.0.0
 	github.com/stretchr/testify v1.12.1
 )
