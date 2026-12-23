@@ -1,8 +1,7 @@
 # Changelog
 
-## [6.0.1](https://github.com/roadrunner-server/lock/compare/v6.0.0...v6.0.1) (2026-12-23)
+## 6.0.1 (2026-12-23)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.1 release ([ed99068](https://github.com/roadrunner-server/lock/commit/ed99068fb21d3f715d8ffc048f0e7be59ec6d55f))
+- 📦 **Dependencies**: Update `github.com/redis/go-redis/v9` to `v9.24.1`, `github.com/roadrunner-server/api-go/v6` to `v6.1.0`, `golang.org/x/sys` to `v0.51.0`, and the Go toolchain to `go1.27.5`.
