@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/redis/go-redis/v9 v9.24.1
-	github.com/roadrunner-server/api-go/v6 v6.1.0
+	github.com/roadrunner-server/api-go/v6 v6.1.1
 )
 
 require (
